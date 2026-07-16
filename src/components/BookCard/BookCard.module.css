@@ -12,6 +12,12 @@
 .cover {
   width: 100%;
   height: 200px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.cover:hover {
+  opacity: 0.85;
 }
 
 .info {
