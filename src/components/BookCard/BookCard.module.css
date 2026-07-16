@@ -1,0 +1,61 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 160px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.cover {
+  width: 100%;
+  height: 200px;
+}
+
+.info {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.name {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1f2328;
+  line-height: 1.3;
+}
+
+.author {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #57606a;
+}
+
+.price {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #3b82d4;
+}
+
+.addBtn {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #3b82d4;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.15s;
+}
+
+.addBtn:hover {
+  background: #2563b0;
+}
