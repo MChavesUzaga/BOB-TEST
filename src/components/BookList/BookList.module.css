@@ -16,3 +16,9 @@
   flex-wrap: wrap;
   gap: 1.25rem;
 }
+
+.empty {
+  font-size: 0.9rem;
+  color: #57606a;
+  margin: 0;
+}

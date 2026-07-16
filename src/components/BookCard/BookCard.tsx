@@ -17,6 +17,7 @@ export default function BookCard({ book, onAddToCart }: BookCardProps) {
       <div className={styles.info}>
         <h2 className={styles.name}>{book.name}</h2>
         <p className={styles.author}>{book.author}</p>
+        <p className={styles.meta}>{book.language} · {book.year}</p>
         <p className={styles.price}>${book.price.toFixed(2)}</p>
         <button
           className={styles.addBtn}

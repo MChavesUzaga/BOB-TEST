@@ -35,6 +35,12 @@
   color: #57606a;
 }
 
+.meta {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #57606a;
+}
+
 .price {
   margin: 0;
   font-size: 0.9rem;
